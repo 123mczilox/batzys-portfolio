@@ -1,0 +1,184 @@
+:root {
+    --primary-color: bisque;
+    --secondary-color: saddlebrown;
+    --padding-horizontal: 100px;
+    --padding-vertical: none;
+    margin: 0;
+}
+
+body, h1, h2, h3, h4, h5, h6, p {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+}
+
+nav {
+    background-color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: var(--padding-horizontal);
+    padding-left: var(--padding-horizontal);
+    padding-bottom: 14px;
+    padding-top: 16px;
+    color: saddlebrown;
+}
+
+#homeSection {
+    display: flex;
+    padding-right: var(--padding-horizontal);
+    padding-left: var(--padding-horizontal);
+    padding-bottom: 12px;
+    padding-top: 12px;
+    justify-content: space-between;
+    align-items: center;
+    height: 90vh;
+    font-weight: 250;
+}
+
+#homeSection > div {
+    padding-right: 80px;
+    padding-left: 80px
+}
+
+#homeSection > img {
+    width: 260px;
+    border-radius: 800px;
+    padding-bottom: 16px;
+    padding-top: 24px;
+}
+
+nav > div > a {
+    color: saddlebrown;
+    margin-right: 8px;
+    text-decoration: none;
+}
+
+#homeSection > div > h2 {
+    text-decoration: none;
+    color: teal;
+    text-emphasis: teal;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: bolder;
+
+}
+
+
+#homeSection > div > p {
+    color: #555555;
+    font-size: large;
+    font-weight: bold;
+
+}
+
+#homeSection > div > button {
+    all: unset;
+    background-color: var(--primary-color);
+    color: teal;
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-bottom: 12px;
+    padding-top: 12px;
+    /*padding: 8px 24px;*/
+    font-size: 17px;
+    border-radius: 100px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#homeSection > div > button:hover {
+    all: unset;
+    background-color: darkseagreen;
+    color: teal;
+    padding-right: 10px;
+    padding-left: 10px;
+    padding-bottom: 12px;
+    padding-top: 12px;
+    /*padding: 8px 24px;*/
+    font-size: 17px;
+    border-radius: 100px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#projects > h2 {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+#projects > p {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    color: #555;
+}
+
+.projects {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+
+}
+
+.project {
+    background: bisque;
+    width: 300px;
+    border-radius: 10px;
+    border-style: hidden;
+    margin-top: auto;
+    margin-bottom: auto;
+
+}
+
+.project > img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.project > button {
+    all-space-treatment: unset;
+    margin: 20px 1px;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 25px;
+    background: #4a6cf7;
+    color: white;
+    font-size: 14px;
+    cursor: grab;
+    margin-left: 10px;
+
+
+}
+
+.project > button:hover {
+    all-space-treatment: unset;
+    margin: 20px 1px;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 25px;
+    background: teal;
+    color: #ffffff;
+    font-size: 14px;
+    cursor: grab;
+    margin-left: 10px;
+}
+
+.project > p {
+    padding: 10px 22px;
+}
+
+.project > h2 {
+    padding: 10px 22px;
+}
+ .contacts>h2{
+        display: flex;
+     text-align: center;
+     color: teal;
+     height: 80vh;
+     padding-top: 80px;
+     align-items: baseline;
+    }
